@@ -2,6 +2,8 @@
 
 package leetcode_75.medium.maximum_subsequence_score.kotlin
 
+import java.util.PriorityQueue
+
 class Solution {
     fun maxScore(nums1: IntArray, nums2: IntArray, k: Int): Long {
         val n = nums1.size
