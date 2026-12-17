@@ -17,9 +17,3 @@ class Solution {
         return dp[m - 1][n - 1]
     }
 }
-
-fun main() {
-    val m = 3
-    val n = 7
-    Solution().uniquePaths(m, n)
-}
