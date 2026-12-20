@@ -18,9 +18,3 @@ class Solution {
         return free
     }
 }
-
-fun main() {
-    val prices = intArrayOf(1, 3, 2, 8, 4, 9)
-    val fee = 2
-    Solution().maxProfit(prices, fee)
-}
